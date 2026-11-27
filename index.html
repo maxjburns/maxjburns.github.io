@@ -1,1 +1,135 @@
-Hello World
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Max Burns | Mechanical Engineering PhD</title>
+  <meta name="description" content="Max Burns, PhD candidate in Mechanical Engineering at Stanford University, working on robotics and human motion.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="container nav">
+      <a href="index.html" class="brand">Max <span>Burns</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">About</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="publications.html">Publications</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Hero / About ===== -->
+    <section class="container hero">
+      <div class="avatar">
+        <div class="avatar-inner">
+          <img src="media/profile.jpg" alt="Max Burns">
+        </div>
+      </div>
+      <div>
+        <h1>Max Burns <span class="pronouns">(he/him)</span></h1>
+        <p class="subtitle">Stanford University · Wearable Robotics and Biomechanics</p>
+        <p>
+          I'm a 3rd-year PhD candidate in Mechanical Engineering at Stanford University, supported by the
+          NSF Graduate Research Fellowship and the Stanford Graduate Fellowship. My research focuses on how 
+          we can use wearable sensors and predictive models to provide more effective and intuitive lower-limb
+          exoskeleton assistance. In my first project I developed a <a href="portfolio.html#motion-prediction">diffusion model to predict human motion during daily tasks</a>, aiming
+          to understand the relative value of different types of context in motion anticipation. Currently, I'm developing wearables for long-term
+          human motion tracking, and novel thin tactile sensors for ground interaction force measurement. I'm advised by 
+          Prof. Monroe Kennedy III in the
+          <a href="https://arm.stanford.edu/">Stanford ARM Lab</a> and Prof. Steve Collins in the
+          <a href="https://biomechatronics.stanford.edu/">Stanford Biomechatronics Lab</a>.
+        </p>
+        <p>
+          Before Stanford, I earned my B.S. in Mechanical Engineering at MIT. As an undergraduate
+          researcher in the MIT Newman Lab for Biomechanics and Human Rehabilitation, my work focused
+          on the development and characterization of an
+          <a href="portfolio.html#instrumented-cane">instrumented cane</a>, which could be used to
+          predict the postural sway velocity of a user. I also worked in MIT CSAIL on <a href="portfolio.html#auxbots">flipper-style
+          locomotion for modular auxetic robots</a>, and in MIT D-Lab on <a href="portfolio.html#evaporative-cooling">evaporative cooling</a> for
+          communities that lack access to an electricity grid. Outside the lab, I co-founded the
+          <a href="https://assistivetech.mit.edu/">MIT Assistive Technology Club</a>, which pairs small groups of students with a person who has a
+          disability to develop a prototype that improves their daily life.
+        </p>
+        <div class="links-row">
+          <a class="btn btn-primary" href="mailto:maxburns@stanford.edu">Email</a>
+          <a class="btn" href="cv.html">CV</a>
+          <a class="btn" href="https://scholar.google.com/citations?user=MBY59mEAAAAJ&amp;hl=en"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>Google Scholar</a>
+          <a class="btn" href="https://www.linkedin.com/in/max-burns-77a2aa205/"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.887 1.637-1.823 3.37-1.823 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
+          <a class="btn" href="https://github.com/maxjburns"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.135.165.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Research interests ===== -->
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Research Interests</h2>
+        <div class="grid-3">
+          <div class="card interest-card">
+            <h3>Assistive Devices</h3>
+            <p>Instrumented tools for quantifying balance and postural sway, and codesigning assistive devices with the people who use them.</p>
+          </div>
+          <div class="card interest-card">
+            <h3>Human Motion Tracking</h3>
+            <p>Measuring and predicting how people move during everyday tasks, and understanding the relevance of different information sources.</p>
+          </div>
+          <div class="card interest-card">
+            <h3>Wearable Robotics</h3>
+            <p>Using wearable sensing and models of human movement to build better assistive exoskeletons which can leave the lab.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Education snapshot + News ===== -->
+    <section class="section">
+      <div class="container grid-2">
+        <div>
+          <h2 class="section-title">Education</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <h3>Ph.D., Mechanical Engineering</h3>
+              <div class="timeline-meta"><span>Stanford University</span><span class="when">2024 – 2029 (expected)</span></div>
+            </div>
+            <div class="timeline-item">
+              <h3>B.S., Mechanical Engineering</h3>
+              <div class="timeline-meta"><span>Massachusetts Institute of Technology</span><span class="when">2020 – 2024</span></div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h2 class="section-title">Recent Work</h2>
+          <ul class="news">
+            <li><span class="date">Nov 2026</span><span>Presented a <a href="pdfs/wu_tsai_hpa_2026_poster.pdf">poster</a> at the 2026 Wu Tsai Human Performance Alliance Symposium.</span></li>
+            <li><span class="date">Oct 2026</span><span>Presented a <a href="pdfs/bars_2026_poster.pdf">poster</a> and Student Spotlight Talk at BARS (Bay Area Robotics Symposium) for path prediction work.</span></li>
+            <li><span class="date">Sep 2026</span><span>New preprint on comparing sensing modalities for human motion prediction during daily tasks, now on <a href="https://arxiv.org/abs/2609.37971">arXiv</a>.</span></li>
+          </ul>
+
+          <h2 class="section-title press-title">Press</h2>
+          <ul class="news">
+            <li><span class="date">Apr 2026</span><span><a href="https://mitadmissions.org/blogs/entry/high-schools-highway-miles-and-an-mit-story-waiting-in-rural-ohio/">high schools, highway miles, and an MIT story waiting in rural ohio</a> (MIT Admissions Blog)</span></li>
+            <li><span class="date">Jul 2024</span><span><a href="https://www.eecs.mit.edu/an-assisted-step-forward-max-burns-talks-about-the-process-and-teamwork-of-invention/">An assisted step forward: Max Burns talks about the process, and teamwork, of invention</a> (MIT EECS)</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>&copy; <span id="year"></span> Max Burns</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

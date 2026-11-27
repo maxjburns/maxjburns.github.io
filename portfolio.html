@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Max Burns</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="container nav">
+      <a href="index.html" class="brand">Max <span>Burns</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">About</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="publications.html">Publications</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>Portfolio</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Filter buttons: data-filter must match a word in each card's data-category -->
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="research">Research</button>
+          <button class="filter-btn" data-filter="design">Design</button>
+          <button class="filter-btn" data-filter="industry">Industry</button>
+          <button class="filter-btn" data-filter="teams">Teams &amp; Outreach</button>
+        </div>
+
+        <div class="grid-3">
+          <!-- Copy one of these <article> blocks to add a project.
+               Replace the placeholder text in .project-thumb with <img src="media/your-image.jpg" alt="...">
+               The optional <details class="project-more"> block adds a "Read more" section. -->
+
+          <!-- ===== Stanford ===== -->
+          <article id="motion-prediction" class="card project-card" data-category="research">
+            <div class="project-thumb fit"><img src="media/motion_prediction_fig1.jpg" alt="Example task set and 3D reconstruction from the study protocol, with the subject path in red and tasks in green"></div>
+            <div class="project-body">
+              <h3>Human Motion Prediction During Daily Tasks</h3>
+              <p>Comparing the utility of inertial, occupancy, semantic, and intent information for predicting how people move during everyday tasks. (Stanford, 2024–present)</p>
+              <details class="project-more">
+                <summary>Read more</summary>
+                <p>Presented a poster and Student Spotlight Talk at BARS (Bay Area Robotics Symposium), and a poster at the 2026 Wu Tsai Human Performance Alliance Symposium.</p>
+                <figure>
+                  <a href="pdfs/bars_2026_poster.pdf"><img src="media/bars_2026_poster.jpg" alt="BARS poster: Comparing Utility of Inertial, Occupancy, Semantic, and Intent Information in Human Motion Prediction During Daily Tasks"></a>
+                  <figcaption>BARS poster. Click to open the full poster.</figcaption>
+                </figure>
+                <figure>
+                  <a href="pdfs/wu_tsai_hpa_2026_poster.pdf"><img src="media/wu_tsai_hpa_2026_poster.jpg" alt="Wu Tsai poster: Smart Wearables for Human Motion Prediction and Assessment"></a>
+                  <figcaption>Smart Wearables for Human Motion Prediction and Assessment (Wu Tsai HPA Symposium 2026). Click to open the full poster.</figcaption>
+                </figure>
+              </details>
+              <div class="tags"><span class="tag">Research</span></div>
+              <div class="project-links"><a href="https://human-motion-diffusion.github.io/">Project Site →</a><a href="pdfs/path_prediction_utility.pdf">Paper (PDF)</a><a href="https://arxiv.org/abs/2609.37971">arXiv</a><a href="pdfs/bars_2026_poster.pdf">BARS Poster</a><a href="pdfs/wu_tsai_hpa_2026_poster.pdf">Wu Tsai Poster</a></div>
+            </div>
+          </article>
+
+          <!-- ===== MIT Newman Lab ===== -->
+          <article id="instrumented-cane" class="card project-card" data-category="research design">
+            <div class="project-thumb fit"><img src="media/instrumented_cane_fig1.jpg" alt="Instrumented cane sensor outputs and a photograph of the cane used in the study"></div>
+            <div class="project-body">
+              <h3>Instrumented Cane for Balance Assessment</h3>
+              <p>The development and characterization of an instrumented cane, which could be used to predict the postural sway velocity of a user. (MIT Newman Lab for Biomechanics and Human Rehabilitation, 2022–2024)</p>
+              <details class="project-more">
+                <summary>Read more</summary>
+                <p>Wrote software for an instrumented cane which predicts the speed of the user’s center of pressure (sway velocity) for a given window of time. Sway velocity is a strong quantitative predictor of fall risk, and predictions from the cane can be made continuously in the user’s daily life. Conducted balance experiments with 24 total participants, including 8 adults over 65.</p>
+              </details>
+              <div class="tags"><span class="tag">Research</span><span class="tag">Design</span></div>
+              <div class="project-links"><a href="pdfs/instrumented_cane.pdf">Paper (PDF)</a><a href="pdfs/ICORR_2025_poster_v3.pdf">Poster</a><a href="https://patents.google.com/patent/US20250339087A1/en">Patent App.</a></div>
+            </div>
+          </article>
+
+          <!-- ===== MIT CSAIL ===== -->
+          <article id="auxbots" class="card project-card" data-category="research design">
+            <div class="project-thumb fit"><img src="media/auxbots_fig1.jpg" alt="AuxBot module contracted and expanded, a render of its actuation module, and modules linked by wire constraints"></div>
+            <div class="project-body">
+              <h3>Auxetic Modular Robots with the MIT Distributed Robotics Lab</h3>
+              <p>These “Auxbots” are auxetic modular robots which leverage unique shell geometry to induce uniform volumetric expansion when actuated. (MIT CSAIL, 2022)</p>
+              <details class="project-more">
+                <summary>Read more</summary>
+                <p>I joined Daniela Rus’s Distributed Robotics Lab in the Spring of 2022 as an undergraduate researcher focused on the development of modular robots. A former graduate student designed the robots based upon the design of Hoberman spheres.</p>
+                <p>I was interested in investigating more effective methods of locomotion for systems of these robots, so I experimented with adding physical constraints between adjacent robots. Adding constraints turned volumetric expansion into a transformation from a linear to an angled state, which I then used for mudskipper-inspired locomotion in simple systems of bots.</p>
+                <figure>
+                  <img src="media/auxbots_locomotion.jpg" alt="A system of Auxbots">
+                  <figcaption>Mudskipper-inspired locomotion used by a system of Auxbots.</figcaption>
+                </figure>
+                <p>This work resulted in a publication in IEEE Robotics and Automation Letters (RA-L), presented during ICRA 2023.</p>
+              </details>
+              <div class="tags"><span class="tag">Research</span><span class="tag">Design</span></div>
+              <div class="project-links"><a href="pdfs/auxbots.pdf">Paper (PDF)</a></div>
+            </div>
+          </article>
+
+          <!-- ===== MIT D-Lab ===== -->
+          <article id="evaporative-cooling" class="card project-card" data-category="research design">
+            <div class="project-thumb"><img src="media/evap_cooling_setup.jpg" alt="The evaporative cooling experimental setup in MIT D-Lab"></div>
+            <div class="project-body">
+              <h3>Evaporative Cooling Experimental Design with MIT D-Lab</h3>
+              <p>The focus of my research was investigating the performance of clay pot coolers, which are devices used in hot and dry climates in off-grid communities to stave off spoilage of fruits and leafy greens. (MIT D-Lab, 2021–2022)</p>
+              <details class="project-more">
+                <summary>Read more</summary>
+                <p>I worked with MIT D-Lab’s Evaporative Cooling Group from the summer of 2021 until early 2022, during which I developed a large-scale automated experimental setup. These coolers leverage temperature change from the evaporation of water to maintain a cool and humid internal environment for food storage.</p>
+                <figure>
+                  <img src="media/clay_pot_diagram.jpg" alt="A functional diagram of a clay pot cooler">
+                  <figcaption>A functional diagram of a clay pot cooler.</figcaption>
+                </figure>
+                <p>My goal was to investigate the effects of cooler geometry and material to develop recommendations for MIT D-Lab’s efforts to reduce food spoilage in rural regions of Kenya and India. The experimental setup used an Arduino Mega connected to a total of 30 sensors, which recorded the mass, temperature, humidity, and barometric pressure of six clay pot coolers over a series of 2-week experiments. I compiled my results into a poster, which I presented at IEEE’s Global Humanitarian Technology Conference, where I placed first in the student poster session.</p>
+                <figure>
+                  <a href="pdfs/clay_pot_cooler_poster.pdf"><img src="media/clay_pot_poster.jpg" alt="Poster: Investigating Clay Pot Coolers for Produce Storage in Developing Nations"></a>
+                  <figcaption>Investigating Clay Pot Coolers for Produce Storage in Developing Nations (IEEE GHTC 2021). Click to open the full poster.</figcaption>
+                </figure>
+              </details>
+              <div class="tags"><span class="tag">Research</span><span class="tag">Design</span></div>
+              <div class="project-links"><a href="pdfs/clay_pot_cooler_poster.pdf">Poster (PDF)</a></div>
+            </div>
+          </article>
+
+          <!-- ===== J&J ===== -->
+          <article class="card project-card" data-category="industry">
+            <div class="project-thumb"><img src="media/ottava_console.jpg" alt="A surgeon using the OTTAVA Robotic Surgical System controls"></div>
+            <div class="project-body">
+              <h3>Teleoperation Risk Mitigation with Johnson &amp; Johnson Ethicon</h3>
+              <p class="img-credit">Photo: OTTAVA™ Robotic Surgical System, courtesy of J&amp;J MedTech. I cannot show pictures of my work at J&amp;J to ensure confidentiality.</p>
+              <p>I specifically focused on two investigations of risk mitigation regarding the Haptic Interface Devices (HIDs) of the system, which are used by a surgeon to control the surgical tools in a natural way during a laparoscopic procedure. (J&amp;J, 2022)</p>
+              <details class="project-more">
+                <summary>Read more</summary>
+                <p>In the summer of 2022, I worked as a systems engineering intern at J&amp;J Ethicon, where I contributed to the development of their robot-assisted surgical system.</p>
+                <p>In my first project, I developed a Python script which used HID position and orientation data from our clinical trials to characterize the physical effects of modifying the tools used in the procedure. This project was my first introduction to kinematic analysis with 3D transformation matrices, and I built a thorough understanding of the process of teleoperation on the J&amp;J surgical platform. Other team members then used this script to determine risk factors associated with the HIDs.</p>
+                <p>I also collaborated with another intern to investigate controller behavior of another surgical platform to compare to the J&amp;J system. This project focused on data collection, so I spent two weeks becoming more familiar with the controllers and how they interact with the tip of the surgical instrument during teleoperation.</p>
+              </details>
+              <div class="tags"><span class="tag">Industry</span></div>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="industry">
+            <div class="project-thumb"><img src="media/ottava_operating_room.jpg" alt="The OTTAVA Robotic Surgical System in use in an operating room"></div>
+            <div class="project-body">
+              <h3>Kinematic Model Construction with Johnson &amp; Johnson Ethicon</h3>
+              <p class="img-credit">Photo: OTTAVA™ Robotic Surgical System, courtesy of J&amp;J MedTech. I cannot show pictures of my work at J&amp;J to ensure confidentiality.</p>
+              <p>To aid our Data Analytics team in verification of system telemetry data, I developed a full kinematic model of the J&amp;J surgical system using the Python Robotics Toolbox (PRT). (J&amp;J, 2022)</p>
+              <details class="project-more">
+                <summary>Read more</summary>
+                <p>This model supports forward kinematics (FK) and a 3D visualization of the complete system. I used this model for FK data validation and to create animations of surgical motion from our clinical data. Working on this project and reading through the documentation of PRT helped me build a strong understanding of how FK models are constructed from transformation matrices, and how to analyze a high DoF system constructed from simple matrix transforms.</p>
+              </details>
+              <div class="tags"><span class="tag">Industry</span></div>
+            </div>
+          </article>
+
+          <!-- ===== WWF ===== -->
+          <article class="card project-card" data-category="research">
+            <div class="project-thumb"><img src="media/agimpacts_beef.jpg" alt="Cattle in a field, from the AgImpacts beef page"></div>
+            <div class="project-body">
+              <h3>Environmental Trade-offs in Agriculture with World Wildlife Fund</h3>
+              <p>We analyzed datasets for ten common agricultural commodities, with the goal of investigating potential environmental costs connected to reducing greenhouse gas emissions. (WWF, 2020–2021)</p>
+              <details class="project-more">
+                <summary>Read more</summary>
+                <p>I worked on a team with nine other students on an internship for the World Wildlife Fund. My specific focus was on the environmental consequences of the beef industry.</p>
+                <p>Researched environmental trade-offs in beef cattle agriculture, and summarized results in a report and website. Primarily focused on life cycle analysis to determine ecological impact, and website development using Wordpress.</p>
+              </details>
+              <div class="tags"><span class="tag">Research</span></div>
+              <div class="project-links"><a href="https://agimpacts.mit.edu">agimpacts.mit.edu</a></div>
+            </div>
+          </article>
+
+          <!-- ===== Teams & Outreach ===== -->
+          <article class="card project-card" data-category="teams design">
+            <div class="project-thumb"><img src="media/sevt_battery_module.jpg" alt="One of four battery modules which make up the car's complete battery"></div>
+            <div class="project-body">
+              <h3>Battery Modification and Construction with MIT Solar Electric Vehicle Team</h3>
+              <p>I collaborated with a small team of other students on MIT SEVT’s electrical engineering subteam to build a new battery pack for a fully solar-powered electric vehicle. (2020–2022)</p>
+              <details class="project-more">
+                <summary>Read more</summary>
+                <p>This involved a significant amount of firsthand construction, including attachment of surface-mount components to PCBs, 3D printing frames for arrays of lithium-ion cells, and assembly of individual battery modules with a spot-welder. Through this work I became more comfortable with high power electronics and gained a crucial understanding of the safety procedures which minimize the risk of injury or death. I also grew to understand what made our team more effective and how to maintain accountability, as we managed almost every aspect of the battery project within our small group.</p>
+                <ul>
+                  <li>Designed structural components for a fully solar-powered vehicle using Solidworks</li>
+                  <li>Placed first in 2021 American Solar Challenge (August 2021)</li>
+                </ul>
+              </details>
+              <div class="tags"><span class="tag">Teams &amp; Outreach</span><span class="tag">Design</span></div>
+            </div>
+          </article>
+
+          <article id="at-club" class="card project-card" data-category="teams design">
+            <div class="project-thumb"><img src="media/at_club_group.jpg" alt="MIT Assistive Technology Club members at the Spring 2024 showcase"></div>
+            <div class="project-body">
+              <h3>MIT Assistive Technology Club</h3>
+              <p>Re-established the MIT Assistive Technology (AT) Club, which pairs small groups of students with a specific person who has a disability (a codesigner) to develop a polished prototype which improves their daily life. (2023–2024)</p>
+              <details class="project-more">
+                <summary>Read more</summary>
+                <p>Students meet with their codesigner each week to ensure that their ideas are informed by the needs of the users.</p>
+                <p>Guided the leads of six teams of 3-7 students each on technical aspects and direction of their projects. Also organized student recruitment efforts and secured $3,500 in sponsorship funds for the inaugural semester of the club.</p>
+              </details>
+              <div class="tags"><span class="tag">Teams &amp; Outreach</span><span class="tag">Design</span></div>
+              <div class="project-links"><a href="https://assistivetech.mit.edu/">Club Website →</a></div>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="teams">
+            <div class="project-thumb top"><img src="media/grand_sustainability_challenge_2021.jpg" alt="MIT SEA Grand Sustainability Challenge 2021 flyer"></div>
+            <div class="project-body">
+              <h3>Grand Sustainability Challenge</h3>
+              <p>Organizing club members to develop a wide array of projects focused on sustainability, including the Grand Sustainability Challenge (a hackathon for high school students) and other education initiatives. (MIT Sustainable Energy Alliance, 2020–2022)</p>
+              <details class="project-more">
+                <summary>Read more</summary>
+                <ul>
+                  <li>Worked with MIT departments to gather $9,000 for July 2021 Grand Sustainability Challenge (GSC), as Sponsor Relations Lead</li>
+                  <li>Mentored high school students about sustainability issues during GSC</li>
+                  <li>Developed hands-on high-school curriculum focused on sustainable energy</li>
+                </ul>
+              </details>
+              <div class="tags"><span class="tag">Teams &amp; Outreach</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>&copy; <span id="year"></span> Max Burns</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

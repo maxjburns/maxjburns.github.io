@@ -1,0 +1,23 @@
+/* ==========================================================================
+   Saved dark theme
+   To switch the site back to dark, add this line in each page's <head>,
+   right AFTER the style.css link:
+
+     <link rel="stylesheet" href="css/themes/dark.css">
+   ========================================================================== */
+
+:root {
+  --blue: #58a6ff;
+  --blue-dark: #79b8ff;
+  --green: #3fca8f;
+  --green-dark: #5fdba5;
+  --bg: #0f1419;
+  --bg-alt: #151c23;
+  --surface: #1a222b;
+  --text: #e6edf3;
+  --text-muted: #9aa7b4;
+  --border: #2a3540;
+  --tag-blue-bg: #16304f;
+  --tag-green-bg: #133a2b;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
