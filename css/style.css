@@ -8,7 +8,6 @@
   --blue-dark: #174ea6;
   --green: #1a9f6b;
   --green-dark: #127a52;
-  --gradient: linear-gradient(120deg, var(--blue), var(--green));
 
   --bg: #ffffff;
   --bg-alt: #f5f8fa;
@@ -75,7 +74,7 @@ p { margin: 0 0 1em; }
   content: "";
   display: block;
   height: 3px;
-  background: var(--gradient);
+  background: var(--blue);
 }
 
 .nav {
@@ -163,7 +162,7 @@ main { min-height: calc(100vh - 200px); }
   width: 6px;
   height: 1.4em;
   border-radius: 3px;
-  background: var(--gradient);
+  background: var(--blue);
 }
 
 .page-header {
@@ -188,7 +187,7 @@ main { min-height: calc(100vh - 200px); }
   width: 260px;
   height: 260px;
   border-radius: 50%;
-  background: var(--gradient);
+  background: var(--blue);
   padding: 5px;
 }
 .avatar-inner {
@@ -386,7 +385,7 @@ main { min-height: calc(100vh - 200px); }
 
 .project-thumb {
   aspect-ratio: 16 / 10;
-  background: linear-gradient(135deg, var(--tag-blue-bg), var(--tag-green-bg));
+  background: var(--bg-alt);
   display: flex;
   align-items: center;
   justify-content: center;
