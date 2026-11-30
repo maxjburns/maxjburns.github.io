@@ -57,6 +57,46 @@
                Replace the placeholder text in .project-thumb with <img src="media/your-image.jpg" alt="...">
                The optional <details class="project-more"> block adds a "Read more" section. -->
 
+          <!-- ===== Stanford: Argus ===== -->
+          <article id="argus" class="card project-card" data-category="research design">
+            <div class="project-thumb"><img src="media/argus_module.jpg" alt="One Argus module, affixed to the arm, with the camera and IMU on a custom PiHat"></div>
+            <div class="project-body">
+              <h3>Argus: Low-Drift Human Motion Tracking with Visual-Inertial Odometry</h3>
+              <p>An open-source wearable for prototyping visual-inertial human motion tracking algorithms. (Stanford, 2026)</p>
+              <details class="project-more">
+                <summary>Read more</summary>
+                <p>Out-of-lab joint estimation systems primarily rely on IMUs, posing a significant challenge for long-term motion tracking due to drift. Each Argus module is composed of a Raspberry Pi, battery, camera, and IMU, and can run local visual-inertial odometry (VIO) to estimate pose in real-time. An OpenSim inverse kinematics model is used to convert estimated bone poses to biological joint angles at 50 Hz.</p>
+                <figure>
+                  <img src="media/argus_drift_correction.jpg" alt="Feature matching between two Argus module camera frames">
+                  <figcaption>An example frame showing feature matching between modules, used to reduce long-term drift by intermittently correcting relative heading.</figcaption>
+                </figure>
+                <p>In a lower-limb drift study, we observed an insignificant drift of 0.20 degrees per minute, compared to 1.49 and 3.06 degrees per minute in IMU-only systems. These findings support the use of body-mounted cameras to significantly reduce pose tracking error in human motion estimation in the real world.</p>
+              </details>
+              <div class="tags"><span class="tag">Research</span><span class="tag">Design</span></div>
+              <div class="project-links"><a href="https://argus-wearable.github.io/" data-goatcounter-click="out/argus-wearable.github.io">Project Site →</a><a href="pdfs/argus_v1.pdf" data-goatcounter-click="pdf/argus_v1.pdf">Paper (PDF)</a><a href="https://arxiv.org/abs/2611.35124" data-goatcounter-click="out/arxiv.org/abs/2611.35124">arXiv</a><a href="https://github.com/armlabstanford/ProjectArgus" data-goatcounter-click="out/github.com/armlabstanford/ProjectArgus">Hub Code</a><a href="https://github.com/armlabstanford/ArgusModule" data-goatcounter-click="out/github.com/armlabstanford/ArgusModule">Module Code</a></div>
+            </div>
+          </article>
+
+          <!-- ===== Stanford: EddyTac ===== -->
+          <article id="eddytac" class="card project-card" data-category="research design">
+            <div class="project-thumb"><img src="media/eddytac_prototype.webp" alt="The built EddyTac sensor, showing the conductive plate through the clear silicone"></div>
+            <div class="project-body">
+              <h3>EddyTac: A 6-Axis Inductive Tactile Sensor</h3>
+              <p>An inductive six-axis tactile sensor that is low-cost, lightweight, and only 3.1 mm thick. (Stanford, 2026)</p>
+              <details class="project-more">
+                <summary>Read more</summary>
+                <p>Seven coplanar coils on a standard printed circuit board sit beneath a three-blade conductive plate embedded in silicone. Contact loads displace the plate over the coils in six degrees of freedom, and a learned model maps the seven coil inductance changes to the contact wrench.</p>
+                <figure>
+                  <img src="media/eddytac_handwriting.jpg" alt="Tracing a handwritten letter E on an EddyTac sensor, with the center of pressure plotted live on a monitor">
+                  <figcaption>An EddyTac sensor can trace handwriting using the center of pressure.</figcaption>
+                </figure>
+                <p>In a separate test session, the model had average root-mean-square errors of 0.15 N across force components and 1.6 mN m across moment components.</p>
+              </details>
+              <div class="tags"><span class="tag">Research</span><span class="tag">Design</span></div>
+              <div class="project-links"><a href="https://eddytac.github.io/" data-goatcounter-click="out/eddytac.github.io">Project Site →</a><a href="pdfs/eddytac_initial.pdf" data-goatcounter-click="pdf/eddytac_initial.pdf">Paper (PDF)</a><a href="https://arxiv.org/abs/2611.37143" data-goatcounter-click="out/arxiv.org/abs/2611.37143">arXiv</a></div>
+            </div>
+          </article>
+
           <!-- ===== Stanford ===== -->
           <article id="motion-prediction" class="card project-card" data-category="research">
             <div class="project-thumb fit"><img src="media/motion_prediction_fig1.jpg" alt="Example task set and 3D reconstruction from the study protocol, with the subject path in red and tasks in green"></div>
